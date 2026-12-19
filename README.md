@@ -43,6 +43,8 @@ Exact versions: `requirements/sim.txt` and `requirements/agent.txt` (frozen from
 
 ## Installation
 
+Step-by-step guide for a workstation or a cloud GPU instance, with checks and troubleshooting: [docs/setup.md](docs/setup.md).
+
 ```bash
 git clone <this repository> vt6l-agents && cd vt6l-agents
 .venv-seg/bin/hf auth login           # after the agent environment exists; or run setup once, log in, run it again

@@ -48,5 +48,5 @@ No algorithm or agent behaviour was changed. Changed:
 - Removed: `misc/` (archived earlier modes; nothing imported them) and `check_frozen.py`.
 - Added: `requirements/`, `scripts/setup.sh`, `scripts/fetch_models.py`, `scripts/fetch_isaac_assets.py`,
   `scripts/fetch_snack_assets.py` (adopted from the private repository), `.gitignore`, `THIRD_PARTY_LICENSES.md`,
-  READMEs, `assets/rlbench/SHA256SUMS`.
+  READMEs, `docs/setup.md`, `assets/rlbench/SHA256SUMS`.
 - Usage comments that named the old folders (`v3/dialogue/...`) now use repository-relative paths.
