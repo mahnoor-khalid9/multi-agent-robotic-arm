@@ -7,7 +7,7 @@
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 LIVE="$HERE/out/live"  # the files the live screen reads; run.py writes them
 if ps -eo args= | grep -Eq '^[^ ]*python[0-9.]* (-u )?-m sim\.run_(live|scenario)( |$)'; then
-    echo "[v3] a simulator is already running (one Isaac Sim at a time on this GPU); stop it first"; exit 1
+    echo "[launch] a simulator is already running (one Isaac Sim at a time on this GPU); stop it first"; exit 1
 fi
 eval "$(cd "$HERE" && env -u AMENT_PREFIX_PATH PYTHONPATH="$HERE:$HERE/src" "$HERE/.venv-seg/bin/python" -m agent.settings --shell)" || exit 1
 source /opt/ros/jazzy/setup.bash

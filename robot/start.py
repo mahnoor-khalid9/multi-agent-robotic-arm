@@ -29,14 +29,14 @@ def start(scenario, difficulty, seed, out, gui=False, live=None):
     from perception.detector import YoloDetector
 
     out.mkdir(parents=True, exist_ok=True)
-    print("[v3] loading Gemma and YOLO ...", flush=True)
+    print("[start] loading Gemma and YOLO ...", flush=True)
     gemma = Gemma(None)
     detector = YoloDetector(str(models.YOLO_WEIGHTS), models.DETECTOR_IMGSZ, models.DETECTOR_CONF)
     if os.environ.get("PERCEPTION", settings.PERCEPTION) == "fusion":  # PERCEPTION=yolo: the study-v1 detector alone
         from perception.fusion import FusionDetector
-        print("[v3] loading Grounding DINO and SAM 2.1 (unified perception) ...", flush=True)
+        print("[start] loading Grounding DINO and SAM 2.1 (unified perception) ...", flush=True)
         detector = FusionDetector(gemma, detector)
-    print("[v3] starting Isaac Sim ...", flush=True)
+    print("[start] starting Isaac Sim ...", flush=True)
     sim = start_sim(Namespace(scenario=scenario, difficulty=difficulty, seed=seed, gui=gui), out / "sim.log")
     try:
         from agent.ros_bridge import RosBridge

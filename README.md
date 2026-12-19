@@ -178,7 +178,7 @@ The arm speeds and grip settings are in `settings.py`; the joint-limit check (`s
 - Type a request at `>`. When the master asks you something, your next line is the answer.
 - `--instructions FILE.json` runs a list `[{"request": "...", "answers": ["..."]}]` instead of reading the keyboard.
 - `--truth` logs the simulator's true object poses after each request, **for evaluation only**; agents never read them.
-- `--out` is the run folder (default `out/v3d/<date>/run_<time>`). The live screen reads `out/live`.
+- `--out` is the run folder (default `out/runs/<date>/run_<time>`). The live screen reads `out/live`.
 - `HEADLESS=1` hides the Isaac Sim window; `SCREEN=0` skips the live screen. `VLM_*` and `PERCEPTION` environment
   variables override `settings.py` for one run, e.g. `VLM_THINKING=0 ./launch.sh`.
 - Only one simulator can run at a time; `launch.sh` refuses to start a second one.

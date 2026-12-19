@@ -46,7 +46,7 @@ def main():
     ap.add_argument("--truth", action="store_true",
                     help="evaluation only: log the simulator's true object poses after each instruction (the agents never read them)")
     ap.add_argument("--live", type=Path, default=ROOT / "out/live", help="folder the live screen reads")
-    ap.add_argument("--out", type=Path, default=ROOT / "out/v3d" / time.strftime("%Y-%m-%d") / time.strftime("run_%H%M%S"))
+    ap.add_argument("--out", type=Path, default=ROOT / "out/runs" / time.strftime("%Y-%m-%d") / time.strftime("run_%H%M%S"))
     a = ap.parse_args()
 
     from agent.eventlog import EventLog
