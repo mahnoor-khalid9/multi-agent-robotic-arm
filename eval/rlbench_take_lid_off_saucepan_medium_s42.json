@@ -1,0 +1,9 @@
+[
+ {
+  "request": "take lid off the saucepan",
+  "answers": [],
+  "scenario": "rlb_take_lid_off_saucepan",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "request": "stack the other cups on top of the purple cup",
+  "answers": [],
+  "scenario": "rlb_stack_cups",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

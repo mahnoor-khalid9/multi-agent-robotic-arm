@@ -1,0 +1,9 @@
+[
+ {
+  "request": "stack 3 purple blocks",
+  "answers": [],
+  "scenario": "rlb_stack_blocks",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

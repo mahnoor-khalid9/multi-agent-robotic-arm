@@ -1,0 +1,542 @@
+{
+ "rlbench/basketball_in_hoop/ball": {
+  "size_m": [
+   0.06,
+   0.06,
+   0.06
+  ],
+  "world_origin_m": [
+   0.1,
+   0.035,
+   0.7518
+  ]
+ },
+ "rlbench/basketball_in_hoop/basket_ball_hoop_visual": {
+  "size_m": [
+   0.601,
+   0.4325,
+   0.4945
+  ],
+  "world_origin_m": [
+   0.579,
+   0.0293,
+   0.7501
+  ]
+ },
+ "rlbench/basketball_in_hoop/hoop_without_stand": {
+  "size_m": [
+   0.1969,
+   0.4325,
+   0.3828
+  ],
+  "world_origin_m": [
+   0.3769,
+   0.0293,
+   0.8618
+  ]
+ },
+ "rlbench/basketball_in_hoop/basket_boundary_root": {
+  "size_m": [
+   0.3,
+   0.55,
+   0.0
+  ],
+  "world_origin_m": [
+   0.25,
+   0.0,
+   0.752
+  ]
+ },
+ "rlbench/close_jar/jar0": {
+  "size_m": [
+   0.0912,
+   0.0939,
+   0.1099
+  ],
+  "world_origin_m": [
+   0.2509,
+   -0.0136,
+   0.7485
+  ]
+ },
+ "rlbench/close_jar/jar1": {
+  "size_m": [
+   0.0912,
+   0.0939,
+   0.1099
+  ],
+  "world_origin_m": [
+   0.4229,
+   -0.0056,
+   0.7485
+  ]
+ },
+ "rlbench/close_jar/jar_lid0": {
+  "size_m": [
+   0.0744,
+   0.0741,
+   0.0212
+  ],
+  "world_origin_m": [
+   0.2932,
+   0.2773,
+   0.7514
+  ]
+ },
+ "rlbench/close_jar/spawn_boundary": {
+  "size_m": [
+   0.3328,
+   0.3727,
+   0.0
+  ],
+  "world_origin_m": [
+   0.25,
+   -0.089,
+   0.752
+  ]
+ },
+ "rlbench/empty_container/large_container": {
+  "size_m": [
+   0.3176,
+   0.3176,
+   0.05
+  ],
+  "world_origin_m": [
+   0.25,
+   -0.0,
+   0.751
+  ]
+ },
+ "rlbench/empty_container/small_container0": {
+  "size_m": [
+   0.2,
+   0.1255,
+   0.0508
+  ],
+  "world_origin_m": [
+   0.25,
+   -0.25,
+   0.7512
+  ]
+ },
+ "rlbench/empty_container/small_container1": {
+  "size_m": [
+   0.2,
+   0.1255,
+   0.0508
+  ],
+  "world_origin_m": [
+   0.25,
+   0.25,
+   0.7512
+  ]
+ },
+ "rlbench/meat_off_grill/chicken_visual": {
+  "size_m": [
+   0.1119,
+   0.0466,
+   0.043
+  ],
+  "world_origin_m": [
+   0.1969,
+   -0.2292,
+   1.0465
+  ]
+ },
+ "rlbench/meat_off_grill/grill_visual": {
+  "size_m": [
+   0.2886,
+   0.5511,
+   0.5278
+  ],
+  "world_origin_m": [
+   0.2667,
+   -0.0364,
+   0.6954
+  ]
+ },
+ "rlbench/meat_off_grill/steak_visual": {
+  "size_m": [
+   0.1034,
+   0.0493,
+   0.0172
+  ],
+  "world_origin_m": [
+   0.2153,
+   -0.0835,
+   1.0467
+  ]
+ },
+ "rlbench/put_knife_on_chopping_board/boundary": {
+  "size_m": [
+   0.5,
+   0.25,
+   0.0
+  ],
+  "world_origin_m": [
+   0.25,
+   0.15,
+   0.752
+  ]
+ },
+ "rlbench/put_knife_on_chopping_board/chopping_board_visual": {
+  "size_m": [
+   0.411,
+   0.2071,
+   0.0147
+  ],
+  "world_origin_m": [
+   0.251,
+   -0.101,
+   0.7518
+  ]
+ },
+ "rlbench/put_knife_on_chopping_board/knife_block_visual": {
+  "size_m": [
+   0.0814,
+   0.0889,
+   0.1636
+  ],
+  "world_origin_m": [
+   0.2852,
+   0.1334,
+   0.7471
+  ]
+ },
+ "rlbench/put_knife_on_chopping_board/knife_visual": {
+  "size_m": [
+   0.0156,
+   0.0283,
+   0.2158
+  ],
+  "world_origin_m": [
+   0.3166,
+   0.1205,
+   0.7692
+  ]
+ },
+ "rlbench/put_knife_on_chopping_board/knife_lying": {
+  "size_m": [
+   0.2158,
+   0.0283,
+   0.0156
+  ],
+  "world_origin_m": [
+   0.8771,
+   0.1205,
+   -0.3244
+  ]
+ },
+ "rlbench/put_rubbish_in_bin/bin_visual": {
+  "size_m": [
+   0.2,
+   0.2,
+   0.1886
+  ],
+  "world_origin_m": [
+   0.3367,
+   -0.2805,
+   0.7521
+  ]
+ },
+ "rlbench/put_rubbish_in_bin/rubbish_visual": {
+  "size_m": [
+   0.0937,
+   0.0868,
+   0.0352
+  ],
+  "world_origin_m": [
+   0.3346,
+   0.1034,
+   0.751
+  ]
+ },
+ "rlbench/put_rubbish_in_bin/tomato1_visual": {
+  "size_m": [
+   0.0655,
+   0.0655,
+   0.075
+  ],
+  "world_origin_m": [
+   0.369,
+   0.2526,
+   0.7517
+  ]
+ },
+ "rlbench/put_rubbish_in_bin/tomato2_visual": {
+  "size_m": [
+   0.0655,
+   0.0655,
+   0.075
+  ],
+  "world_origin_m": [
+   0.346,
+   -0.0384,
+   0.7537
+  ]
+ },
+ "rlbench/put_shoes_in_box/box_base": {
+  "size_m": [
+   0.36,
+   0.26,
+   0.1505
+  ],
+  "world_origin_m": [
+   0.225,
+   -0.15,
+   0.7495
+  ]
+ },
+ "rlbench/put_shoes_in_box/box_lid": {
+  "size_m": [
+   0.35,
+   0.2681,
+   0.0123
+  ],
+  "world_origin_m": [
+   0.2249,
+   -0.1414,
+   0.9003
+  ]
+ },
+ "rlbench/put_shoes_in_box/shoe1_visual": {
+  "size_m": [
+   0.1635,
+   0.1,
+   0.075
+  ],
+  "world_origin_m": [
+   0.225,
+   0.376,
+   0.7502
+  ]
+ },
+ "rlbench/put_shoes_in_box/shoe2_visual": {
+  "size_m": [
+   0.1635,
+   0.091,
+   0.075
+  ],
+  "world_origin_m": [
+   0.225,
+   0.2245,
+   0.7502
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_boundary0": {
+  "size_m": [
+   0.6,
+   0.36,
+   0.0
+  ],
+  "world_origin_m": [
+   0.25,
+   0.225,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_boundary1": {
+  "size_m": [
+   0.6,
+   0.36,
+   0.0
+  ],
+  "world_origin_m": [
+   0.25,
+   -0.225,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_boundary2": {
+  "size_m": [
+   0.25,
+   0.1,
+   0.0
+  ],
+  "world_origin_m": [
+   0.425,
+   0.0,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_boundary3": {
+  "size_m": [
+   0.25,
+   0.1,
+   0.0
+  ],
+  "world_origin_m": [
+   0.075,
+   0.0,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_distractor0": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.4,
+   -0.225,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_distractor1": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.4,
+   -0.075,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_distractor2": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.4,
+   0.075,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_distractor3": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.4,
+   0.225,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_target0": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.125,
+   -0.075,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_target1": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.125,
+   -0.225,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_target2": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.125,
+   0.075,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_target3": {
+  "size_m": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "world_origin_m": [
+   0.125,
+   0.225,
+   0.752
+  ]
+ },
+ "rlbench/stack_blocks/stack_blocks_target_plane": {
+  "size_m": [
+   0.075,
+   0.075,
+   0.0
+  ],
+  "world_origin_m": [
+   0.25,
+   0.0,
+   0.752
+  ]
+ },
+ "rlbench/stack_cups/cup1_visual": {
+  "size_m": [
+   0.0941,
+   0.0941,
+   0.1421
+  ],
+  "world_origin_m": [
+   0.2546,
+   0.2029,
+   0.7487
+  ]
+ },
+ "rlbench/stack_cups/cup2_visual": {
+  "size_m": [
+   0.0941,
+   0.0941,
+   0.1421
+  ],
+  "world_origin_m": [
+   0.2546,
+   0.0019,
+   0.7487
+  ]
+ },
+ "rlbench/stack_cups/cup3_visual": {
+  "size_m": [
+   0.0941,
+   0.0941,
+   0.1421
+  ],
+  "world_origin_m": [
+   0.2546,
+   -0.2081,
+   0.7487
+  ]
+ },
+ "rlbench/take_lid_off_saucepan/saucepan_lid_visual": {
+  "size_m": [
+   0.23,
+   0.23,
+   0.0401
+  ],
+  "world_origin_m": [
+   0.2236,
+   0.0296,
+   0.824
+  ]
+ },
+ "rlbench/take_lid_off_saucepan/saucepan_visual": {
+  "size_m": [
+   0.229,
+   0.4414,
+   0.1074
+  ],
+  "world_origin_m": [
+   0.2236,
+   -0.0765,
+   0.7516
+  ]
+ }
+}

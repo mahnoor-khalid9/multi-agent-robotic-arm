@@ -1,0 +1,9 @@
+[
+ {
+  "request": "empty the container in the to maroon container",
+  "answers": [],
+  "scenario": "rlb_empty_container",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

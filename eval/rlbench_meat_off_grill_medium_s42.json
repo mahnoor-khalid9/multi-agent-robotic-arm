@@ -1,0 +1,9 @@
+[
+ {
+  "request": "take the steak off the grill",
+  "answers": [],
+  "scenario": "rlb_meat_off_grill",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

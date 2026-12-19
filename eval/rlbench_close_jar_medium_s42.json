@@ -1,0 +1,9 @@
+[
+ {
+  "request": "close the maroon jar",
+  "answers": [],
+  "scenario": "rlb_close_jar",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

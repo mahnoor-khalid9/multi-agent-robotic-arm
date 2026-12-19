@@ -1,0 +1,12 @@
+[
+ {"request": "put the cheezit in the tan tray",
+  "expect": {"food_003_cracker_box": "storage_basket"}, "feasible": true},
+ {"request": "put the jello box on top of the cheezit box",
+  "expect": {"food_008_pudding_box": "on:food_003_cracker_box"}, "feasible": true},
+ {"request": "put the apple, the milk and the water bottle in the blue tray",
+  "expect": {"apple": "serving_tray", "milk": "serving_tray", "water_bottle": "serving_tray"}, "feasible": true},
+ {"request": "put the mug in the blue tray",
+  "expect": {"coffee_mug": "serving_tray"}, "feasible": null},
+ {"request": "I know it is tight, try to put the mug in the blue tray anyway",
+  "expect": {"coffee_mug": "serving_tray"}, "feasible": null}
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "request": "put the shoes in the box",
+  "answers": [],
+  "scenario": "rlb_put_shoes_in_box",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

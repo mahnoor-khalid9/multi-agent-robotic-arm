@@ -1,0 +1,9 @@
+[
+ {
+  "request": "put the ball in the hoop",
+  "answers": [],
+  "scenario": "rlb_basketball_in_hoop",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

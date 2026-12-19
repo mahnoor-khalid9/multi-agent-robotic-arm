@@ -1,0 +1,212 @@
+[
+ {
+  "id": "T01",
+  "class": "C1",
+  "request": "put the mug in the blue tray",
+  "expect": {
+   "coffee_mug": "serving_tray"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T02",
+  "class": "C1",
+  "request": "put the apple in the blue tray",
+  "expect": {
+   "apple": "serving_tray"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T03",
+  "class": "C1",
+  "request": "put the cheezit in the tan tray",
+  "expect": {
+   "food_003_cracker_box": "storage_basket"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T04",
+  "class": "C2",
+  "request": "put the apple in the blue tray and leave the milk where it is",
+  "expect": {
+   "apple": "serving_tray"
+  },
+  "keep_still": [
+   "milk"
+  ],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T05",
+  "class": "C2",
+  "request": "put the cheezit in the tan tray, do not move the jello",
+  "expect": {
+   "food_003_cracker_box": "storage_basket"
+  },
+  "keep_still": [
+   "food_008_pudding_box"
+  ],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T06",
+  "class": "C3",
+  "request": "put the tallest box in the tan tray",
+  "expect": {
+   "food_003_cracker_box": "storage_basket"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T07",
+  "class": "C3",
+  "request": "put the cup in the blue tray",
+  "expect": {
+   "coffee_mug": "serving_tray"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T08",
+  "class": "C4",
+  "request": "put the apple and the milk in the blue tray",
+  "expect": {
+   "apple": "serving_tray",
+   "milk": "serving_tray"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T09",
+  "class": "C4",
+  "request": "put the water bottle and the jello in the tan tray",
+  "expect": {
+   "water_bottle": "storage_basket",
+   "food_008_pudding_box": "storage_basket"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T10",
+  "class": "C4",
+  "request": "put the apple, the milk and the water bottle in the blue tray",
+  "expect": {
+   "apple": "serving_tray",
+   "milk": "serving_tray",
+   "water_bottle": "serving_tray"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T11",
+  "class": "C4",
+  "request": "put the jello box on top of the cheezit box",
+  "expect": {
+   "food_008_pudding_box": "on:food_003_cracker_box"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T12",
+  "class": "C4",
+  "request": "put water, milk, mug, apple in blue tray",
+  "expect": {
+   "water_bottle": "serving_tray",
+   "milk": "serving_tray",
+   "coffee_mug": "serving_tray",
+   "apple": "serving_tray"
+  },
+  "keep_still": [],
+  "feasible": true,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ },
+ {
+  "id": "T13",
+  "class": "C4",
+  "request": "put water, milk, apple, mug and jello in tan tray",
+  "expect": {
+   "water_bottle": "storage_basket",
+   "milk": "storage_basket",
+   "apple": "storage_basket",
+   "coffee_mug": "storage_basket",
+   "food_008_pudding_box": "storage_basket"
+  },
+  "keep_still": [],
+  "feasible": null,
+  "answers": [
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked.",
+   "Yes, that is the one I mean. Please do only what I asked."
+  ]
+ }
+]

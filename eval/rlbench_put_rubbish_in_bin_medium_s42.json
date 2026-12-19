@@ -1,0 +1,9 @@
+[
+ {
+  "request": "put rubbish in bin",
+  "answers": [],
+  "scenario": "rlb_put_rubbish_in_bin",
+  "difficulty": "medium",
+  "seed": 42
+ }
+]

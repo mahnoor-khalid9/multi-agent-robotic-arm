@@ -1,0 +1,20 @@
+#usda 1.0
+(
+    defaultPrim = "Model"
+    doc = "NVIDIA Residential model, recentered and converted to metres; original geometry and materials retained."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Model"
+{
+    def Xform "Source" (
+        prepend references = @../../../data/assets/nvidia_residential/Assets/ArchVis/Residential/Appliances/Refrigerators/fridge.usd@
+    )
+    {
+        float3 xformOp:scale:metres = (0.01, 0.01, 0.01)
+        double3 xformOp:translate:centre = (-3.814697265625e-8, -0, -0.9229079914093018)
+        uniform token[] xformOpOrder = ["xformOp:translate:centre", "xformOp:scale:metres"]
+    }
+}
+

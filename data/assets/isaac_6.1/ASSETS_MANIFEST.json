@@ -1,0 +1,345 @@
+[
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/002_master_chef_can.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/002_master_chef_can.usd",
+  "size": 628788,
+  "etag": "f35f91bd6b91c57b61392f0a1045adab",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/003_cracker_box.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/003_cracker_box.usd",
+  "size": 460952,
+  "etag": "95d7eaa2bc91f8456bd6f5b7526e9e1f",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/004_sugar_box.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/004_sugar_box.usd",
+  "size": 459614,
+  "etag": "bfcb8a959e2918395e8f59b5563f6403",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/005_tomato_soup_can.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/005_tomato_soup_can.usd",
+  "size": 467592,
+  "etag": "a76dcbbec388379abd622d45f20d8c63",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/006_mustard_bottle.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/006_mustard_bottle.usd",
+  "size": 459223,
+  "etag": "36f27e6e0fd36015241214518c45075c",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/007_tuna_fish_can.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/007_tuna_fish_can.usd",
+  "size": 458590,
+  "etag": "1c242606bcdbc2d9ead1bfe2f6571472",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/008_pudding_box.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/008_pudding_box.usd",
+  "size": 461205,
+  "etag": "b046877fdbbc25c8b2d2bc8e945f255d",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/009_gelatin_box.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/009_gelatin_box.usd",
+  "size": 461296,
+  "etag": "96fc7fb018c8dd5a9a5c59de8de00e20",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/010_potted_meat_can.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/010_potted_meat_can.usd",
+  "size": 464966,
+  "etag": "2656b381b18a894cba7be3edb9df6b15",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/011_banana.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/011_banana.usd",
+  "size": 458300,
+  "etag": "8ecfa9adb27382c6f6697a5272c7a2f5",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/019_pitcher_base.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/019_pitcher_base.usd",
+  "size": 467461,
+  "etag": "69812bdb68a8b47854e6dc25cc2b6228",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/021_bleach_cleanser.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/021_bleach_cleanser.usd",
+  "size": 458209,
+  "etag": "45d07e82811806bb501f0ed74c453ea5",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/024_bowl.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/024_bowl.usd",
+  "size": 461493,
+  "etag": "43a6265b1cde2cf4b525af18197441ad",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/025_mug.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/025_mug.usd",
+  "size": 556851,
+  "etag": "9ff23ab4c294d5a94aaddce0729adbda",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/035_power_drill.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/035_power_drill.usd",
+  "size": 484564,
+  "etag": "7f55cf143dc6e748a30543923ca3411c",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/036_wood_block.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/036_wood_block.usd",
+  "size": 463065,
+  "etag": "b8728da6c2d75aa8d2f579bd512a6823",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/037_scissors.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/037_scissors.usd",
+  "size": 468876,
+  "etag": "88399044915f06472105c3e4554b8150",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/040_large_marker.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/040_large_marker.usd",
+  "size": 464885,
+  "etag": "01691cf6715528004a5515359b4a7d44",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/051_large_clamp.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/051_large_clamp.usd",
+  "size": 507675,
+  "etag": "2b77b4697cd2f1012a5862c1f69f4ec3",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/052_extra_large_clamp.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/052_extra_large_clamp.usd",
+  "size": 510601,
+  "etag": "6747341b2702eb193f115bbb22bfe218",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/061_foam_brick.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/061_foam_brick.usd",
+  "size": 464709,
+  "etag": "7701d6f2ec6241156c15d23e75707948",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/002_master_chef_can_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/002_master_chef_can_COLOR.png",
+  "size": 13635419,
+  "etag": "02d40dc20c80cae5970f26c699842196-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/003_cracker_box_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/003_cracker_box_COLOR.png",
+  "size": 13564223,
+  "etag": "4b20f7e16a431e45012b3a5c54e7d0e1-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/004_sugar_box_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/004_sugar_box_COLOR.png",
+  "size": 15511838,
+  "etag": "516271630ce9ac4e81877723cfbdd672-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/005_tomato_soup_can_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/005_tomato_soup_can_COLOR.png",
+  "size": 12416459,
+  "etag": "d6a119303aa6553403bf9196f8b02b2b-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/006_mustard_bottle_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/006_mustard_bottle_COLOR.png",
+  "size": 13059413,
+  "etag": "81a62dfa5a15dcf420ee82f018feb1ad-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/007_tuna_fish_can_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/007_tuna_fish_can_COLOR.png",
+  "size": 10319795,
+  "etag": "265fdbd0c14fc1c03ab3a8b0c3dc417d-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/008_pudding_box_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/008_pudding_box_COLOR.png",
+  "size": 11774885,
+  "etag": "68283c2989d022bf40b66fae16aecfdf-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/009_gelatin_box_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/009_gelatin_box_COLOR.png",
+  "size": 11332968,
+  "etag": "b4af78196c272145f63e40be4ea57cec-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/010_potted_meat_can_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/010_potted_meat_can_COLOR.png",
+  "size": 11030261,
+  "etag": "b634798622443f74773af985dd3ea99b-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/011_banana_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/011_banana_COLOR.png",
+  "size": 6096662,
+  "etag": "9b8096c366c50ea3a36173b6c02fd70f",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/019_pitcher_base_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/019_pitcher_base_COLOR.png",
+  "size": 7645626,
+  "etag": "7993b53cbed589ef7dbb70b93c207b5a",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/021_bleach_cleanser_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/021_bleach_cleanser_COLOR.png",
+  "size": 12843013,
+  "etag": "01f1aaa5c206f422593a9721ca65ddcf-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/024_bowl_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/024_bowl_COLOR.png",
+  "size": 7836979,
+  "etag": "aef5e92e581a91e58e404df7d8ae0aa3",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/025_mug_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/025_mug_COLOR.png",
+  "size": 8282618,
+  "etag": "a2b2a2f4f7bf7e71d2498e7a6fc10139",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/035_power_drill_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/035_power_drill_COLOR.png",
+  "size": 8009103,
+  "etag": "180f221093feb177a4e037a1c4a2b1cf",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/036_wood_block_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/036_wood_block_COLOR.png",
+  "size": 14005254,
+  "etag": "726fdd305f0b8ec361c8a9300e0597b3-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/037_scissors_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/037_scissors_COLOR.png",
+  "size": 4503890,
+  "etag": "fce8abfdf6aa5edf09f87f09c879887f",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/040_large_marker_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/040_large_marker_COLOR.png",
+  "size": 4687059,
+  "etag": "43498245fa5767d4050638b1fd4c8586",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/051_large_clamp_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/051_large_clamp_COLOR.png",
+  "size": 5751730,
+  "etag": "307e8392f3b3f0624ebd1bb180a0731c",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/052_extra_large_clamp_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/052_extra_large_clamp_COLOR.png",
+  "size": 8464027,
+  "etag": "b37c40da11f65a09768af514be8fa377-2",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/061_foam_brick_COLOR.png",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/061_foam_brick_COLOR.png",
+  "size": 6495191,
+  "etag": "9736545779bf060dcb7930aa5362ece1",
+  "licence": "YCB object set (Calli et al., ycbbenchmarks.com; original scans commonly cited as CC BY 4.0 - UNVERIFIED) converted to USD by NVIDIA; use governed by NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/cone.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/cone.usd",
+  "size": 16673,
+  "etag": "867930db799baf5b090ccc71e1745a0f",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/cube.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/cube.usd",
+  "size": 2682,
+  "etag": "adb143afc0139bb463eb33eeaf695948",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/cylinder.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/cylinder.usd",
+  "size": 10300,
+  "etag": "140004ff3b21122da802a5e94ee18dba",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/disk.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/disk.usd",
+  "size": 12809,
+  "etag": "7d75b4f7b7fb145543dba2ec3a495151",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/plane.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/plane.usd",
+  "size": 2240,
+  "etag": "0ba2a5cfd3af2e612d57bb41b5b8eb83",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/sphere.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/sphere.usd",
+  "size": 659099,
+  "etag": "65ad2e67b1116225169db0dc3fa95d22",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ },
+ {
+  "file": "data/assets/isaac_6.1/Isaac/Props/Shapes/torus.usd",
+  "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Shapes/torus.usd",
+  "size": 102426,
+  "etag": "b8c923da68e2310dcbf3f6cf121254b2",
+  "licence": "NVIDIA Isaac Sim asset (procedural primitive); NVIDIA Isaac Sim asset terms (UNVERIFIED: no licence file on the server for this folder)"
+ }
+]

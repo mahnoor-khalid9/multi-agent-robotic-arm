@@ -1,0 +1,23 @@
+#usda 1.0
+(
+    defaultPrim = "Model"
+    doc = "NVIDIA Isaac Sim SM_Mug_D1, uniformly scaled to 75 percent and recentered; original geometry and materials retained."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Model"
+{
+    def Xform "Source"
+    {
+        double3 xformOp:translate:centre = (0, -0.014528302821629427, -0.0412986650772691)
+        float3 xformOp:scale:size = (0.75, 0.75, 0.75)
+        uniform token[] xformOpOrder = ["xformOp:translate:centre", "xformOp:scale:size"]
+
+        def Xform "Asset" (
+            prepend references = @../../../data/assets/isaac_6.1/Isaac/Props/Mugs/SM_Mug_D1.usd@
+        )
+        {
+        }
+    }
+}

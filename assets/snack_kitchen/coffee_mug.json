@@ -1,0 +1,80 @@
+{
+  "name": "blue coffee mug",
+  "source": "NVIDIA Isaac Sim 6.1 Props/Mugs",
+  "source_page": "https://docs.isaacsim.omniverse.nvidia.com/5.0.0/replicator_tutorials/tutorial_replicator_pose_estimation.html",
+  "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Mugs/SM_Mug_D1.usd",
+  "wrapper": "assets/snack_kitchen/models/coffee_mug.usd",
+  "source_file": "data/assets/isaac_6.1/Isaac/Props/Mugs/SM_Mug_D1.usd",
+  "source_metres_per_unit": 1.0,
+  "source_centre": [
+    0.0,
+    0.019371070428839236,
+    0.05506488676969214
+  ],
+  "uniform_scale": 0.75,
+  "size_m": [
+    0.06660587161915288,
+    0.09566362167156583,
+    0.08259733015453821
+  ],
+  "mass_kg": 0.15,
+  "mass_basis": "study-defined empty small mug; not measured or supplied by NVIDIA",
+  "collision_basis": "open compound approximation: bottom, four tapered wall bands, and conservative handle boxes; not a scanned collision mesh",
+  "body_profile_source_m": [
+    [
+      0.0,
+      0.03,
+      0.0312
+    ],
+    [
+      0.03,
+      0.06,
+      0.0391
+    ],
+    [
+      0.06,
+      0.09,
+      0.0432
+    ],
+    [
+      0.09,
+      0.11012977353938427,
+      0.044405
+    ]
+  ],
+  "files": [
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Mugs/.thumbs/256x256/SM_Mug_D1.usd.png",
+      "file": "data/assets/isaac_6.1/Isaac/Props/Mugs/.thumbs/256x256/SM_Mug_D1.usd.png",
+      "bytes": 67772,
+      "sha256": "a29b9d31914ae9d45ac72c591e5a57175d7c3e2810425e06667b7370ac3763d7"
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Mugs/SM_Mug_D1.usd",
+      "file": "data/assets/isaac_6.1/Isaac/Props/Mugs/SM_Mug_D1.usd",
+      "bytes": 336614,
+      "sha256": "30066ca129ec5df093bfde4be9245e29992ea295632389671645fdc19577ca31"
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Mugs/texture/T_Mug_D1_Albedo.png",
+      "file": "data/assets/isaac_6.1/Isaac/Props/Mugs/texture/T_Mug_D1_Albedo.png",
+      "bytes": 2036686,
+      "sha256": "4a813762c3747c27e3d6d39617d16bb41a2ace305c52c4ace2879a70b2135a17"
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Mugs/texture/T_Mug_D1_Normal.png",
+      "file": "data/assets/isaac_6.1/Isaac/Props/Mugs/texture/T_Mug_D1_Normal.png",
+      "bytes": 762002,
+      "sha256": "0a1e2258d7afa02a77cccf88bb0f65106a923d07bd277889ba2f4374cd9431e4"
+    },
+    {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/Props/Mugs/texture/T_Mug_D1_ORM.png",
+      "file": "data/assets/isaac_6.1/Isaac/Props/Mugs/texture/T_Mug_D1_ORM.png",
+      "bytes": 3796660,
+      "sha256": "4d2393af9f298b33df3e6bb08e1fab5e5523dd520952f8d5fd30d8071c30eb68"
+    }
+  ],
+  "runtime_materials": [
+    "OmniPBR.mdl"
+  ]
+}
