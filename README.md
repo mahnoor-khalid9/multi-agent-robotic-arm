@@ -8,7 +8,8 @@ own role prompt. The system records every model call, token, robot action and co
 analysis.
 
 Status: research code. It runs one simulator on one GPU. See [Limitations](#limitations) before relying on a result.
-Lineage and change history: [docs/provenance.md](docs/provenance.md). Licences: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+Lineage and change history: [docs/provenance.md](docs/provenance.md). Licence: GNU AGPL-3.0 ([LICENSE](LICENSE)); third-party
+components: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ## Contents
 
@@ -48,7 +49,7 @@ Step-by-step guide for a workstation or a cloud GPU instance, with checks and tr
 ```bash
 git clone <this repository> vt6l-agents && cd vt6l-agents
 .venv-seg/bin/hf auth login           # after the agent environment exists; or run setup once, log in, run it again
-bash scripts/setup.sh --yolo-from <path or https URL of yolo11s_seg_r1.pt>
+bash scripts/setup.sh
 bash scripts/setup.sh --check         # verify everything, offline
 ```
 
@@ -59,15 +60,14 @@ bash scripts/setup.sh --check         # verify everything, offline
    Isaac Sim 6.1 asset server, checked against the committed size and MD5/SHA-256; `scripts/fetch_snack_assets.py`: 70
    files, about 122 MB, read by HTTP byte ranges from NVIDIA's 22.9 GB Residential pack, checked by SHA-256);
 3. downloads the models at the revisions pinned in `settings.py` (`scripts/fetch_models.py`): Gemma into `models/`,
-   Grounding DINO and SAM 2.1 into the Hugging Face cache; installs the YOLO weights into `weights/` after checking
-   their SHA-256.
+   Grounding DINO and SAM 2.1 into the Hugging Face cache; checks the SHA-256 of the YOLO weights in `weights/`.
 
-Two artifacts are not downloadable from a public source yet:
+The YOLO weights come with the repository: `weights/yolo11s_seg_r1.pt` (20.5 MB, SHA-256 `a5e6767f…e79e2`), our
+fine-tune of Ultralytics YOLO11s-seg on renders of our own simulated scenes, under AGPL-3.0 like the rest of the
+repository. The training script and data are not included.
 
-- **YOLO weights** `weights/yolo11s_seg_r1.pt` (20.5 MB, SHA-256 `a5e6767f…e79e2`, our YOLO11s-seg fine-tune). They will be
-  published as a release asset of this repository once the licence question in `THIRD_PARTY_LICENSES.md` is settled;
-  until then the authors provide the file. Pass it with `--yolo-from`.
-- **RLBench meshes** for the rlb_* scenes: not redistributable. See [assets/README.md](assets/README.md).
+One artifact is not downloadable from a public source: the **RLBench meshes** for the rlb_* scenes (not
+redistributable). See [assets/README.md](assets/README.md).
 
 ## Quick start
 
@@ -299,7 +299,7 @@ collision geometry, wall gaps, open containers and scene-change detection.
    by a benchmark. Deep containers (bin 130 mm, shoe box 100 mm) are untested in the live system.
 9. **Scene self-check:** `take_lid_off_saucepan` hard, seeds 0 and 6, cannot be generated; the self-check reports false
    failures for the `rlb_put_shoes_in_box_v4` alias.
-10. **Licences:** see `THIRD_PARTY_LICENSES.md`; the repository licence is not chosen yet.
+10. **Licences:** the repository is AGPL-3.0; third-party assets and models keep their own terms (`THIRD_PARTY_LICENSES.md`).
 
 ## Repository layout
 

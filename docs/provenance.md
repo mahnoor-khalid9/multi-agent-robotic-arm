@@ -49,4 +49,5 @@ No algorithm or agent behaviour was changed. Changed:
 - Added: `requirements/`, `scripts/setup.sh`, `scripts/fetch_models.py`, `scripts/fetch_isaac_assets.py`,
   `scripts/fetch_snack_assets.py` (adopted from the private repository), `.gitignore`, `THIRD_PARTY_LICENSES.md`,
   READMEs, `docs/setup.md`, `assets/rlbench/SHA256SUMS`.
+- Later: `LICENSE` (GNU AGPL-3.0) and the YOLO weights `weights/yolo11s_seg_r1.pt` committed under it.
 - Usage comments that named the old folders (`v3/dialogue/...`) now use repository-relative paths.

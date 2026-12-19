@@ -3,6 +3,7 @@
 /.venv-seg
 /models
 weights/*.pt
+!weights/yolo11s_seg_r1.pt
 __pycache__/
 *.py[cod]
 .pytest_cache/

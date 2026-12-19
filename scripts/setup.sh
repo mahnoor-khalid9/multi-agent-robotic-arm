@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Install everything this repository needs below its own folder: the two Python environments, the NVIDIA assets and
 # the pretrained models. Safe to run again: finished steps are verified and skipped.
-#   bash scripts/setup.sh --yolo-from <path or https URL of yolo11s_seg_r1.pt>
+#   bash scripts/setup.sh                       # the YOLO weights come with the repository
+#   bash scripts/setup.sh --yolo-from <file|URL> # only to replace them with another copy (SHA-256 checked)
 #   bash scripts/setup.sh --check      # only verify (no network)
 # System prerequisites (not installed here; see README.md): Ubuntu 24.04, an NVIDIA RTX GPU with a CUDA 13 driver,
 # ROS 2 Jazzy in /opt/ros/jazzy (with python3-opencv for the live screen), uv, Python 3.12, a Hugging Face login with

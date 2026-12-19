@@ -47,16 +47,16 @@ git clone <repository URL> multi-agent-robotic-arm && cd multi-agent-robotic-arm
 ```bash
 uv venv --python 3.12 .venv-seg && uv pip install --python .venv-seg/bin/python huggingface_hub
 .venv-seg/bin/hf auth login        # a token whose account accepted the Gemma terms on huggingface.co/google/gemma-4-E4B-it
-bash scripts/setup.sh --yolo-from <path or https URL of yolo11s_seg_r1.pt>
+bash scripts/setup.sh
 ```
 
 `scripts/setup.sh` creates `.venv` (Isaac Sim 6.1) and `.venv-seg` (agents and perception) from `requirements/`,
 downloads the NVIDIA props into `data/assets/` and the models at the revisions pinned in `settings.py`, and checks
 every file's size and hash. It took 12 minutes in the validation (most of it Gemma's 15 GB). It is safe to run again.
 
-Two files come from the authors, not from a public server (see `THIRD_PARTY_LICENSES.md`):
+The YOLO weights (`weights/yolo11s_seg_r1.pt`) come with the clone; `setup.sh` checks their SHA-256.
+One input comes from the authors, not from a public server (see `THIRD_PARTY_LICENSES.md`):
 
-- `yolo11s_seg_r1.pt` (our YOLO fine-tune, SHA-256 in `settings.py`): pass it with `--yolo-from`.
 - The RLBench meshes, only for the `rlb_*` scenes. From the repository root:
   ```bash
   tar -xzf rlbench_meshes.tar.gz && (cd assets/rlbench && sha256sum -c --quiet SHA256SUMS && echo meshes OK)
@@ -93,6 +93,6 @@ NVIDIA Isaac Sim EULA.
 | `models`, `.venv` or `.venv-seg` shown as broken links | the folder was copied, not cloned. Delete the links and run `scripts/setup.sh` (or clone again) |
 | `a simulator is already running` | one Isaac Sim at a time: stop the other one (its `python -m sim.run_scenario` process) |
 | Gemma download fails with 401/403 | not logged in, or the account has not accepted the Gemma terms |
-| `YOLO weights ... MISSING or wrong checksum` | pass the authors' file with `--yolo-from`; a different file is refused |
+| `YOLO weights ... MISSING or wrong checksum` | the file in `weights/` is missing or changed: `git checkout -- weights/yolo11s_seg_r1.pt` |
 | CUDA out of memory at start-up | another process holds GPU memory (`nvidia-smi`); 12 GB is the tested minimum |
 | `rlb_*` scene loads without its look | the RLBench meshes are not installed (step 4) |

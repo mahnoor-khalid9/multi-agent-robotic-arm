@@ -1,14 +1,14 @@
 """Download the pretrained models at the revisions pinned in settings.py, and install the YOLO weights.
 
-    .venv-seg/bin/python scripts/fetch_models.py --yolo-from <file or https URL>
+    .venv-seg/bin/python scripts/fetch_models.py
     .venv-seg/bin/python scripts/fetch_models.py --check      # verify what is there, without network access
 
   Gemma 4 E4B-it   -> models/gemma-4-E4B-it (about 15 GB). Gated on Hugging Face: accept Google's Gemma terms on the
                       model page and log in once (.venv-seg/bin/hf auth login); the token stays in ~/.cache/huggingface.
   Grounding DINO   -> the Hugging Face cache (~/.cache/huggingface/hub, about 0.9 GB)
   SAM 2.1 tiny     -> the Hugging Face cache (about 0.3 GB)
-  YOLO11s-seg r1   -> weights/yolo11s_seg_r1.pt (20.5 MB, our fine-tune; not on any public hub: see README, "Models").
-                      Copied or downloaded from --yolo-from and accepted only if its SHA-256 matches settings.py.
+  YOLO11s-seg r1   -> weights/yolo11s_seg_r1.pt (20.5 MB, our fine-tune, committed in the repository; AGPL-3.0).
+                      Checked against the SHA-256 in settings.py; --yolo-from replaces it with another copy.
 """
 import argparse
 import hashlib

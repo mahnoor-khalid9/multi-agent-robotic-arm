@@ -17,19 +17,21 @@ owner's declaration was read; not checked = taken from general knowledge, confir
 | Gemma 4 E4B-it | `models/` (fetched) | `apache-2.0` with Google's Gemma 4 licence link (model card) | not committed | model card header only |
 | Grounding DINO base | HF cache (fetched) | Apache-2.0 | not committed | not checked (no licence line in the card header) |
 | SAM 2.1 hiera-tiny | HF cache (fetched) | Apache-2.0 (model card) | not committed | yes |
-| YOLO11s-seg fine-tune (`weights/yolo11s_seg_r1.pt`) | not committed | Ultralytics YOLO is AGPL-3.0; weights trained from it are commonly treated as AGPL-3.0 unless an Ultralytics Enterprise licence applies | **decide before release** | package metadata read |
+| YOLO11s-seg fine-tune (`weights/yolo11s_seg_r1.pt`) | committed | AGPL-3.0 (trained with Ultralytics YOLO, AGPL-3.0; training renders from our own scenes) | published with the repository | package licence read |
 | Ultralytics (package) | `.venv-seg` (installed) | AGPL-3.0 | installed by the user | yes |
 | Isaac Sim 6.1.0.0 | `.venv` (installed from pypi.nvidia.com) | NVIDIA Isaac Sim licence (EULA) | installed by the user; `launch.sh` sets `OMNI_KIT_ACCEPT_EULA=YES` | not re-read |
 | PyTorch, transformers, other Python packages | both environments | their own licences (mostly BSD, MIT, Apache-2.0) | installed by the user | not checked one by one |
 | ROS 2 Jazzy | `/opt/ros/jazzy` | Apache-2.0 and others | installed by the user | not checked |
 
-## Open decisions before publishing
+## This repository
 
-1. **Repository licence.** None is chosen. The code imports Ultralytics (AGPL-3.0). Choosing AGPL-3.0 for this repository
-   is the simplest compatible choice; a permissive licence needs advice on the Ultralytics dependency.
-2. **YOLO weights.** Publishing `yolo11s_seg_r1.pt` (for example as a GitHub release asset) likely puts it under AGPL-3.0.
-   The training renders came from our own scenes; the training data and procedure are not in this repository.
-3. **RLBench meshes.** Six rlb_* scenes look like RLBench only with these meshes. Either ask Imperial College for
+Our code, our assets (VT6L model, snack-kitchen wrappers) and the YOLO weights are released under the GNU Affero General
+Public License v3.0 (`LICENSE`), compatible with the Ultralytics dependency. Third-party files committed here (Robotiq
+gripper, 3D-COSI instruments) keep their CC BY 4.0 licences.
+
+## Open decisions
+
+1. **RLBench meshes.** Six rlb_* scenes look like RLBench only with these meshes. Either ask Imperial College for
    permission to redistribute them, or ship only the exporter (`scripts/export_rlbench_meshes.py`) and the checksums.
-4. **Isaac Sim EULA.** `launch.sh` accepts NVIDIA's EULA non-interactively. The README tells users that running it means
+2. **Isaac Sim EULA.** `launch.sh` accepts NVIDIA's EULA non-interactively. The README tells users that running it means
    they accept it.
